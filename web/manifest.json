@@ -1,0 +1,9 @@
+{
+  "name": "Cafe Quintal - Cadastro",
+  "short_name": "Cafe Quintal",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F3E7D7",
+  "theme_color": "#6D4C41",
+  "description": "Formulario de cadastro completo em Flutter."
+}
